@@ -99,3 +99,13 @@
 I enjoy designing systems as much as writing the code behind them.
 
 [![bindushreebade's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=bindushreebade&area=true&hide_border=true&days=50)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+---
+
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bindushreebade/bindushreebade/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bindushreebade/bindushreebade/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/bindushreebade/bindushreebade/output/github-contribution-grid-snake.svg" />
+</picture>
