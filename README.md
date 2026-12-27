@@ -97,3 +97,7 @@
 ### ⚡ Fun Fact
 
 I enjoy designing systems as much as writing the code behind them.
+
+[![bindushreebade's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=bindushreebade&area=true&hide_border=true&days=90)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+https://platane.github.io/snk/
