@@ -82,24 +82,7 @@
 # 👀 Profile Views
 
 ![](https://komarev.com/ghpvc/?username=bindushreebade\&color=brightgreen)
-
----
-
-### 🚀 Currently Building
-
-* AI-powered productivity systems
-* Smart reminder & bill management agents
-* RAG-based GenAI applications
-* Full-stack scalable platforms
-
----
-
-### ⚡ Fun Fact
-
-I enjoy designing systems as much as writing the code behind them.
-
-[![bindushreebade's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=bindushreebade&area=true&hide_border=true&days=50)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
+  
 ---
 
 ## 🐍 Contribution Snake
